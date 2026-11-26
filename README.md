@@ -43,9 +43,9 @@ when scheduled or assigned; routine findings may be silent and recorded internal
 | Specialist | Execution model | Verified status / limitation |
 | :--- | :--- | :--- |
 | `Cipher` | Daily capability research | Research-to-checklist follow-through by Second verified; documentation-only result, not connector-deployment proof |
-| `Codex` | Daily overnight delegated skill review and assigned engineering | October 25 scheduled review succeeded; new daily cadence awaits natural-run verification |
-| `Vanguard` | Daily overnight delegated security audit and assigned reviews | Latest manual delegated check was incomplete; maintained-scanner prerequisite repaired, full audit recheck pending |
-| `Forge` | Daily overnight delegated capability audit and assigned architecture work | October 25 scheduled audit succeeded; new daily cadence awaits natural-run verification |
+| `Codex` | Daily overnight delegated skill review and assigned engineering | November 26 manual delegated GPT-6.1 Sol review and full wrapper verified; 57 offline tests passed; next restored natural run remains unobserved |
+| `Vanguard` | Daily overnight delegated security audit and assigned reviews | November 26 bounded delegated scan, masking, semantic review and full wrapper verified; findings remain open; next restored natural run remains unobserved |
+| `Forge` | Daily overnight delegated capability audit and assigned architecture work | November 26 natural daily execution observed; corrected manual audit and isolated artifact output also verified |
 | `Nexus` | Delegated review during memory consolidation | Completed delegated sessions observed; not an always-running service |
 | `Echo` | On-demand drafting and communication review | No dedicated recurring operational job |
 | `Courier` | Heartbeat-coordinated inbox/calendar triage | No dedicated specialist job; integration readiness not independently verified |
@@ -54,16 +54,17 @@ when scheduled or assigned; routine findings may be silent and recorded internal
 Delegation access covers the registered specialists with explicit allowlist
 entries. Agent roles, tool restrictions, credential isolation, and approval gates
 still apply. Status reflects observed evidence, not a claim of uninterrupted service.
-Daily staggered schedules and repair-owner bindings were verified on 2026-10-29.
+Daily staggered schedules and repair-owner bindings were reverified on 2026-11-26.
 Second-owned scheduling wrappers dispatch the actual isolated specialists and
-await their terminal results. October 25 successes are historical; the new natural
-nightly cohort and native failure-to-owner-repair chain remain unproven.
+await their terminal results. Manual verification does not establish the next
+natural run: the restored Codex/Vanguard nightly cohort and a real native
+failure-to-owner-repair-to-successful-payload chain remain unproven.
 Successful audit execution does not mean every finding has been remediated.
 
 ## ⚙️ Systems & Architecture
 - **Coordination Layer:** Local asynchronous blackboard (`BOARD.md`) for offline credential isolation.
 - **Persistence & Autonomy:** Recurring background schedulers (`tactical-heartbeat`, `github-watch`, `memory-consolidation`, `fleet-and-skill-audit`).
-- **Host Environment:** Kali Linux / GPT-6.1 Sol coding and orchestration, with bounded Gemini Flash reconnaissance (`agy`).
+- **Host Environment:** Kali Linux / GPT-6.1 Sol coding and orchestration.
 - **Skill Discovery:** Single-source repository skills, automatically discoverable by OpenClaw and native Codex; instructions load on selection and results require independent verification.
 - **Authoritative Ledger:** Git versioning for all memory and doctrine updates (`USER.md`, `SOUL.md`).
 - **Continuity Discipline:** Milestone task checkpoints, relevant cross-session recall, and backup-before-retirement rules. These are operating procedures, not a claim that every native compaction runs a tested save hook.
