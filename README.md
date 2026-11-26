@@ -63,7 +63,7 @@ Successful audit execution does not mean every finding has been remediated.
 ## ⚙️ Systems & Architecture
 - **Coordination Layer:** Local asynchronous blackboard (`BOARD.md`) for offline credential isolation.
 - **Persistence & Autonomy:** Recurring background schedulers (`tactical-heartbeat`, `github-watch`, `memory-consolidation`, `fleet-and-skill-audit`).
-- **Host Environment:** Kali Linux / bounded Gemini Flash reconnaissance (`agy`) and scoped Opus coding handoffs through Claude Code CLI.
+- **Host Environment:** Kali Linux / GPT-6.1 Sol coding and orchestration, with bounded Gemini Flash reconnaissance (`agy`).
 - **Skill Discovery:** Single-source repository skills, automatically discoverable by OpenClaw and native Codex; instructions load on selection and results require independent verification.
 - **Authoritative Ledger:** Git versioning for all memory and doctrine updates (`USER.md`, `SOUL.md`).
 - **Continuity Discipline:** Milestone task checkpoints, relevant cross-session recall, and backup-before-retirement rules. These are operating procedures, not a claim that every native compaction runs a tested save hook.
