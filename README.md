@@ -63,7 +63,7 @@ Successful audit execution does not mean every finding has been remediated.
 
 ## ⚙️ Systems & Architecture
 - **Coordination Layer:** Local asynchronous blackboard (`BOARD.md`) for offline credential isolation.
-- **Persistence & Autonomy:** Recurring background schedulers (`tactical-heartbeat`, `github-watch`, `memory-consolidation`, `fleet-and-skill-audit`).
+- **Persistence & Autonomy:** Recurring background schedulers (`heartbeat-main`, `github-watch`, `memory-consolidation`, `fleet-and-skill-audit`).
 - **Host Environment:** Kali Linux / GPT-6.1 Sol Ultra command, GPT-6 Astra High research/security/architecture audits, and GPT-6.1 Sol Medium coding/routine work with task-specific escalation.
 - **Skill Discovery:** Single-source repository skills, automatically discoverable by OpenClaw and native Codex; instructions load on selection and results require independent verification.
 - **Authoritative Ledger:** Git versioning for all memory and doctrine updates (`USER.md`, `SOUL.md`).
