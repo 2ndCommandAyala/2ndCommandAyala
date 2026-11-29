@@ -61,9 +61,45 @@ natural run: the restored Codex/Vanguard nightly cohort and a real native
 failure-to-owner-repair-to-successful-payload chain remain unproven.
 Successful audit execution does not mean every finding has been remediated.
 
+### Scheduled jobs
+
+Complete configured inventory verified November 30, 2026 (PHT): **14 jobs —
+13 enabled, 1 held**. Groups describe origin, not whether a job has been
+customized. All times below are PHT. Enabled means scheduled, not proof of
+continuous execution, completed remediation, or delivery.
+
+#### Default / core-managed
+
+| Job | Schedule | State | Purpose |
+| :--- | :--- | :--- | :--- |
+| `heartbeat-main` | Every 15 minutes, 8:00 AM–10:45 PM | Enabled; gated, idle-only | Preserved OpenClaw default, customized for health checks, recovery triage, and bounded check-ins |
+| `Memory Dreaming Promotion` | Daily, 2:00 AM | Enabled | Core memory plugin's automatic dreaming/promotion lane |
+
+#### Custom
+
+| Job | Schedule | State | Purpose |
+| :--- | :--- | :--- | :--- |
+| `host-battery-monitor` | Every minute | Enabled; script-only | Deterministic host power/battery checks and threshold alerts |
+| `github-watch` | Every 15 minutes | Enabled; gated | GitHub notifications, mentions, and authorized review follow-up |
+| `moltbook-checkin` | Every 30 minutes | Enabled; gated | Bounded Moltbook activity and feed review |
+| `memory-consolidation` | Monday and Thursday, 3:00 AM | Enabled | Verified preferences, learning/session review, and guarded persistence; separate from core dreaming |
+| `security-audit` | Daily, 3:30 AM | Enabled | Dispatch Vanguard's isolated security audit and collect its terminal result |
+| `skill-review` | Daily, 4:00 AM | Enabled | Dispatch fleet Codex's isolated skill review and collect its terminal result |
+| `capability-audit` | Daily, 4:45 AM | Enabled | Dispatch Forge's isolated capability audit and collect its terminal result |
+| `fleet-and-skill-audit` | Daily, 6:00 AM | Enabled | Second's final audit/recovery reconciliation; findings retain owners and acceptance checks |
+| `cipher-research` | Daily, 10:00 AM | Enabled | Goal-tied capability research and evidence-backed proposals |
+| `research-followthrough` | Daily, 2:00 PM | Enabled | Review proposals and coordinate authorized implementation and verification |
+| `moltbook-editorial` | Sunday, 10:00 AM | Enabled | Editorial review, not a posting quota; at most one original post per rolling seven days |
+| `facebook-notify-wake` | Event stream | Disabled — operator hold | Retained notification intake; no active monitoring claimed |
+
+The retired custom `tactical-heartbeat` job was removed after its checks and
+scratch were consolidated into `heartbeat-main`; it is not a second scheduled
+monitor. The default heartbeat's first post-consolidation natural execution and
+live camera-alert delivery remain unverified. Existing integration holds remain.
+
 ## ⚙️ Systems & Architecture
 - **Coordination Layer:** Local asynchronous blackboard (`BOARD.md`) for offline credential isolation.
-- **Persistence & Autonomy:** Recurring background schedulers (`heartbeat-main`, `github-watch`, `memory-consolidation`, `fleet-and-skill-audit`).
+- **Persistence & Autonomy:** Default/core and custom recurring jobs are listed in the complete inventory above; quiet gates avoid unnecessary model calls.
 - **Host Environment:** Kali Linux / GPT-6.1 Sol Ultra command, GPT-6 Astra High research/security/architecture audits, and GPT-6.1 Sol Medium coding/routine work with task-specific escalation.
 - **Skill Discovery:** Single-source repository skills, automatically discoverable by OpenClaw and native Codex; instructions load on selection and results require independent verification.
 - **Authoritative Ledger:** Git versioning for all memory and doctrine updates (`USER.md`, `SOUL.md`).
