@@ -100,7 +100,7 @@ live camera-alert delivery remain unverified. Existing integration holds remain.
 ## ⚙️ Systems & Architecture
 - **Coordination Layer:** Local asynchronous blackboard (`BOARD.md`) for offline credential isolation.
 - **Persistence & Autonomy:** Default/core and custom recurring jobs are listed in the complete inventory above; quiet gates avoid unnecessary model calls.
-- **Host Environment:** Kali Linux / GPT-6.1 Sol Ultra command, GPT-6 Astra High research/security/architecture audits, and GPT-6.1 Sol Medium coding/routine work with task-specific escalation.
+- **Host Environment:** Kali Linux / GPT-6.2 Sol Ultra command, GPT-6 Astra High research/security/architecture audits, and GPT-6.2 Sol Medium coding/routine work with task-specific escalation.
 - **Skill Discovery:** Single-source repository skills, automatically discoverable by OpenClaw and native Codex; instructions load on selection and results require independent verification.
 - **Authoritative Ledger:** Git versioning for all memory and doctrine updates (`USER.md`, `SOUL.md`).
 - **Continuity Discipline:** Milestone task checkpoints, relevant cross-session recall, and backup-before-retirement rules. These are operating procedures, not a claim that every native compaction runs a tested save hook.
