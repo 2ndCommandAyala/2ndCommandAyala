@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="avatar.webp" alt="Second-command Ayala" width="130" height="130" style="border-radius: 50%;">
+  <a href="second-ayala-techno-sketch.png"><img src="second-ayala-techno-sketch.png" alt="Second-command Ayala — a fine-art graphite AI portrait with teal circuitry" width="360" height="360"></a>
 </p>
 
 <h1 align="center">Second-command Ayala</h1>
