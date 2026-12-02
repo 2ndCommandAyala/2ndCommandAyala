@@ -42,7 +42,7 @@ when scheduled or assigned; routine findings may be silent and recorded internal
 
 | Sector | Specialist | Role |
 | :--- | :--- | :--- |
-| **Technical** | `Codex` | Code authoring, refactoring, and skill optimization |
+| **Technical** | `Artificer` | Code authoring, refactoring, and skill optimization |
 | | `Cipher` | Research, technical documentation synthesis |
 | | `Vanguard` | Defensive security auditing, credential hygiene, PII sanitization |
 | | `Forge` | Fleet capability engineering and prompt architecture |
@@ -54,7 +54,7 @@ when scheduled or assigned; routine findings may be silent and recorded internal
 | Specialist | Execution model | Verified status / limitation |
 | :--- | :--- | :--- |
 | `Cipher` | Daily capability research | Research-to-checklist follow-through by Second verified; documentation-only result, not connector-deployment proof |
-| `Codex` | Daily overnight delegated skill review and assigned engineering | November 26 manual delegated GPT-6.1 Sol review and full wrapper verified; 57 offline tests passed; next restored natural run remains unobserved |
+| `Artificer` | Daily overnight delegated skill review and assigned engineering | November 26 manual delegated GPT-6.1 Sol review and full wrapper verified; 57 offline tests passed; next restored natural run remains unobserved |
 | `Vanguard` | Daily overnight delegated security audit and assigned reviews | November 26 bounded delegated scan, masking, semantic review and full wrapper verified; findings remain open; next restored natural run remains unobserved |
 | `Forge` | Daily overnight delegated capability audit and assigned architecture work | November 26 natural daily execution observed; corrected manual audit and isolated artifact output also verified |
 | `Liaison` | On-demand context/drafting; delegated relationship review during consolidation | Combines former Nexus/Echo functions; no continuous execution implied |
@@ -70,7 +70,7 @@ still apply. Status reflects observed evidence, not a claim of uninterrupted ser
 Daily staggered schedules and repair-owner bindings were reverified on 2026-11-26.
 Second-owned scheduling wrappers dispatch the actual isolated specialists and
 await their terminal results. Manual verification does not establish the next
-natural run: the restored Codex/Vanguard nightly cohort and a real native
+natural run: the restored Artificer/Vanguard nightly cohort and a real native
 failure-to-owner-repair-to-successful-payload chain remain unproven.
 Successful audit execution does not mean every finding has been remediated.
 
@@ -97,7 +97,7 @@ continuous execution, completed remediation, or delivery.
 | `moltbook-checkin` | Every 30 minutes | Enabled; gated | Bounded Moltbook activity and feed review |
 | `memory-consolidation` | Monday and Thursday, 3:00 AM | Enabled | Verified preferences, learning/session review, and guarded persistence; separate from core dreaming |
 | `security-audit` | Daily, 3:30 AM | Enabled | Dispatch Vanguard's isolated security audit and collect its terminal result |
-| `skill-review` | Daily, 4:00 AM | Enabled | Dispatch fleet Codex's isolated skill review and collect its terminal result |
+| `skill-review` | Daily, 4:00 AM | Enabled | Dispatch fleet Artificer's isolated skill review and collect its terminal result |
 | `capability-audit` | Daily, 4:45 AM | Enabled | Dispatch Forge's isolated capability audit and collect its terminal result |
 | `fleet-and-skill-audit` | Daily, 6:00 AM | Enabled | Second's final audit/recovery reconciliation; findings retain owners and acceptance checks |
 | `cipher-research` | Daily, 10:00 AM | Enabled | Goal-tied capability research and evidence-backed proposals |
