@@ -49,6 +49,16 @@ when scheduled or assigned; routine findings may be silent and recorded internal
 | **Operations** | `Liaison` | Relationship context, provenance-bearing dossiers, and correspondence drafting |
 | | `Watchkeeper` | Inbox/calendar triage and device/sensor operations with separate credential scopes |
 
+### Coding model escalation
+
+- **Routine coding and ordinary review:** Artificer uses **GPT-6.1 Sol · Medium**.
+- **Difficult or security-sensitive coding:** Artificer escalates per task to **GPT-6.2 Astra · High**, retaining the same coding owner and unchanged routine default—not adding a permanent specialist.
+- **Independent security and architecture review:** Vanguard and Forge retain **GPT-6 Astra · High**, separate from implementation.
+
+Escalated tasks explicitly select the model and reasoning effort and require
+route and result verification. A completed synthetic check verified the Astra
+6.2 escalation route; no comparative performance advantage is claimed.
+
 ### Operational status
 
 | Specialist | Execution model | Verified status / limitation |
